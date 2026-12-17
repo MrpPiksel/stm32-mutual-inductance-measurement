@@ -1,0 +1,17 @@
+# Derleme ciktilari
+Debug/
+Release/
+build/
+cmake-build-*/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE dosyalari
+.idea/
+.vscode/
+.settings/
+*.iml
